@@ -14,6 +14,6 @@
    =================================================================== */
 window.ERAS_CUPOM = {
   codigo: "MEMORIAS2026",
-  validade: "",
+  validade: "Válido até 05/01/2027.",
   loja: "https://eraslabel.com"
 };
