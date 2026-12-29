@@ -128,7 +128,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 /* Carta: rolagem sem barra, com degrade embaixo indicando mais texto */
 .eras-content{scrollbar-width:none;-ms-overflow-style:none}
+.eras-stage.eras-letter .eras-content{scrollbar-width:none;-ms-overflow-style:none;scrollbar-color:transparent transparent}
 .eras-content::-webkit-scrollbar{width:0;height:0;display:none}
+.eras-stage.eras-letter .eras-content::-webkit-scrollbar{width:0;height:0;display:none}
+.eras-stage.eras-letter .eras-content::-webkit-scrollbar-thumb{background:transparent}
 .eras-stage.eras-letter::after{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(64px,22%,130px);pointer-events:none;z-index:3;opacity:1;transition:opacity .22s ease;background:linear-gradient(to bottom,rgba(252,253,248,0) 0%,rgba(252,253,248,.55) 38%,rgba(252,253,248,.92) 72%,#fcfdf8 100%)}
 .eras-stage.eras-letter.eras-has-pile::after{bottom:65px}
 .eras-stage.eras-letter.eras-letter-end::after{opacity:0}
