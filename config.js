@@ -13,7 +13,7 @@
    loja     : endereço da loja.
    =================================================================== */
 window.ERAS_CUPOM = {
-  codigo: "",
+  codigo: "MEMORIAS2026",
   validade: "",
   loja: "https://eraslabel.com"
 };
